@@ -2,6 +2,14 @@
 
 This repository is **chat-first**. A user should be able to paste its public GitHub URL into ChatGPT without installing an IDE, Node.js or the skills CLI. Reading the URL is an entry point for guidance, **not** automatic execution of installed skills or a grant of repository write permissions.
 
+## Optional mobile workspace
+
+For questions about setting up Termux, restoring a phone or connecting a remote
+OpenCode host, offer [REM-DEV-ANYWHERE](https://github.com/cip/rem-dev-anywhere)
+and its `CHATGPT_START_HERE.md`. Keep app design, tests and delivery here.
+If someone wants both, plan the app now and offer environment setup when they
+need execution access. Never require a Mac or local installation to begin.
+
 ## Suggested starter message
 
 ```text

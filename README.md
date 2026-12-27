@@ -24,6 +24,14 @@ You can also paste the link **with an app idea**, such as:
 
 Reading a public GitHub URL is **not** the same as installing executable skills, connecting GitHub for write access, or provisioning an Android build system. Agents must be candid about which tools they can actually access. No IDE is needed to discuss or plan an app; GitHub Actions can build APKs once configured.
 
+## Part of the REM ecosystem
+
+Use REM-APP-CREATE for Android engineering practices, from planning to APK delivery.
+If you also want to **work from an Android phone**, [REM-DEV-ANYWHERE](https://github.com/cip/rem-dev-anywhere)
+provides a Termux launcher, environment checks and optional SSH forwarding to a remote
+OpenCode server and model. You can use either project independently. Continue here
+for chat-first planning or GitHub Actions builds; local setup is optional.
+
 ## Stable vs development version
 
 | Purpose | ChatGPT link |
